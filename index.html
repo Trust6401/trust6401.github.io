@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slipnet-collector - Slipnet Config Collector with Customizable Panel</title>
+    <meta name="description" content="Download slipnet-collector, a Slipnet config collector with customizable panel. Free tool for Windows to manage Slipnet configurations easily.">
+    <meta name="keywords" content="config, english, html-css-javascript, html-css-js, html5, iran, persian, python, slipnet, vpn">
+    <meta name="robots" content="index, follow">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.8;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 50px 40px;
+            border-radius: 18px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+        }
+        h1 {
+            font-size: 2.2rem;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        h1 span {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: #555;
+            margin-top: 6px;
+        }
+        h2 {
+            font-size: 1.6rem;
+            color: #1a1a2e;
+            margin-top: 44px;
+            margin-bottom: 18px;
+            font-weight: 600;
+            border-left: 5px solid #3b82f6;
+            padding-left: 14px;
+        }
+        h3 {
+            font-size: 1.2rem;
+            color: #2d3748;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            color: #2d3748;
+        }
+        ul, ol {
+            margin-left: 24px;
+            margin-bottom: 22px;
+        }
+        li {
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .btn-primary {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 16px 36px;
+            border-radius: 40px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(59,130,246,0.35);
+            transition: background 0.2s, transform 0.1s;
+            margin-top: 8px;
+            margin-bottom: 20px;
+        }
+        .btn-primary:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+        .btn-secondary {
+            display: inline-block;
+            background: #6b7280;
+            color: white;
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-size: 1.05rem;
+            font-weight: 500;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(107,114,128,0.3);
+            transition: background 0.2s;
+            margin-top: 8px;
+            margin-bottom: 20px;
+        }
+        .btn-secondary:hover {
+            background: #4b5563;
+            text-decoration: none;
+        }
+        .download-block {
+            background: #f0f4ff;
+            border-radius: 16px;
+            padding: 30px 28px;
+            margin: 32px 0;
+            text-align: center;
+            border: 1px solid #dbeafe;
+        }
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 30px 0 10px;
+        }
+        .badge {
+            display: inline-block;
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .badge.blue {
+            background: #3b82f6;
+        }
+        .badge.grey {
+            background: #6b7280;
+        }
+        code {
+            background: #eef2f7;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            color: #1e293b;
+        }
+        hr {
+            border: none;
+            border-top: 2px solid #e2e8f0;
+            margin: 40px 0;
+        }
+        .footer-meta {
+            margin-top: 48px;
+            padding-top: 28px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.95rem;
+            color: #64748b;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 28px 18px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            h2 {
+                font-size: 1.3rem;
+            }
+            .btn-primary {
+                padding: 14px 24px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            📥 slipnet-collector
+            <span>Collect Slipnet configs with a clean, customizable panel</span>
+        </h1>
+
+        <div class="badge-row">
+            <span class="badge blue">🐍 Python</span>
+            <span class="badge grey">🖥️ Windows</span>
+            <span class="badge">🌐 English &amp; فارسی</span>
+            <span class="badge">⚙️ Custom panel</span>
+        </div>
+
+        <p>
+            <strong>slipnet-collector</strong> is a lightweight desktop tool for Windows. It gathers Slipnet configuration data and shows it in a panel you can customize. No coding skills needed.
+        </p>
+
+        <div class="download-block">
+            <p style="margin-bottom:12px; font-size:1.2rem; font-weight:600;">👇 Download the latest version</p>
+            <a href="https://github.com/Trust6401/slipnet-collector" class="btn-primary" target="_blank" rel="noopener noreferrer">⬇️ Visit GitHub to download</a>
+            <p style="font-size:0.9rem; color:#4b5563; margin-top:6px;">Go to the repository, then click <strong>Releases</strong> → download the <code>.exe</code> file.</p>
+        </div>
+
+        <p>
+            This guide walks you through the download, installation, and first run. You will have the software working in under two minutes.
+        </p>
+
+        <hr>
+
+        <h2>🎯 What does slipnet-collector do?</h2>
+        <p>
+            slipnet-collector fetches Slipnet configuration files from public sources and displays them in a simple window. You can:
+        </p>
+        <ul>
+            <li>View a list of available configs with one click.</li>
+            <li>Copy a config directly to your clipboard.</li>
+            <li>Change the panel layout, colors, or language (English / Persian).</li>
+            <li>Save your favorite configs for later.</li>
+        </ul>
+        <p>
+            The tool runs entirely on your machine. It does not send data anywhere. You control everything.
+        </p>
+
+        <h2>🖥️ System requirements</h2>
+        <ul>
+            <li><strong>Operating system:</strong> Windows 10 or Windows 11 (64-bit recommended).</li>
+            <li><strong>Storage
